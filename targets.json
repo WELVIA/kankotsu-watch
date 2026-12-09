@@ -1,0 +1,5 @@
+[
+  {"name": "awesome-muse-skills", "type": "github", "repo": "aicodedecode/awesome-muse-skills", "category": "カタログ"},
+  {"name": "muse-chat-relay（原典）", "type": "github", "repo": "inuro/muse-chat-relay", "category": "原典"},
+  {"name": "Groq料金・制限", "type": "saas", "url": "https://groq.com/pricing", "category": "SaaS見張り登録のみ"}
+]
